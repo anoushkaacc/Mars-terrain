@@ -117,13 +117,16 @@ This research is conducted by **VG-NET Lab at IISER Thiruvananthapuram** with su
 If you use MarTA-Net or its associated dataset in research, please cite the publication and refer to the dataset repository.
 
 ```bibtex
-@article{chatterjee2026martanet,
-  author  = {Chatterjee, Anoushka and Kandi, Kaustubh Anand and Adhikari, Mainak},
-  title   = {MarTA-Net: A Terrain-Aware U-Net Enhanced with Convolutional Block Attention Modules for Martian Surface Segmentation},
-  journal = {IEEE Internet of Things Journal},
-  year    = {2026},
-  doi     = {10.1109/JIOT.2026.3726564}
-}
+@ARTICLE{11664087,
+  author={Chatterjee, Anoushka and Kandi, Kaustubh Anand and Adhikari, Mainak},
+  journal={IEEE Internet of Things Journal}, 
+  title={MarTA-Net: A Terrain-Aware U-Net Enhanced With Convolutional Block Attention Modules for Martian Surface Segmentation}, 
+  year={2026},
+  volume={13},
+  number={21},
+  pages={51280-51288},
+  keywords={Modeling;Internet of Things;Dies;Training;Decoding;Modules (abstract algebra);Architecture;Computer architecture;Mars;Pixel;Attention U-Net;convolutional block attention mechanism;knowledge distillation (KD);semantic segmentation},
+  doi={10.1109/JIOT.2026.3726564}}
 ```
 
 - Paper: https://doi.org/10.1109/JIOT.2026.3726564
