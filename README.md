@@ -37,7 +37,6 @@ Model status reflects the current repository roadmap; experimental implementatio
 **Chatterjee, Anoushka; Kandi, Kaustubh Anand; Adhikari, Mainak.** “MarTA-Net: A Terrain-Aware U-Net Enhanced with Convolutional Block Attention Modules for Martian Surface Segmentation.” *IEEE Internet of Things Journal*, 2026.
 
 - **IEEE Xplore:** [Read the publication](https://ieeexplore.ieee.org/abstract/document/11664087)
-- **DOI:** [10.1109/JIOT.2026.3726564](https://doi.org/10.1109/JIOT.2026.3726564)
 
 The updated MarTA-Net dataset is hosted on Hugging Face:
 
@@ -117,7 +116,7 @@ This research is conducted by **VG-NET Lab at IISER Thiruvananthapuram** with su
 
 ## Citation
 
-If you use MarTA-Net or its associated dataset in research, please cite the publication and refer to the dataset repository.
+1. If you use MarTA-Net or its associated dataset in research, please cite the publication and refer to the dataset repository.
 
 ```bibtex
 @ARTICLE{11664087,
@@ -131,6 +130,20 @@ If you use MarTA-Net or its associated dataset in research, please cite the publ
   keywords={Modeling;Internet of Things;Dies;Training;Decoding;Modules (abstract algebra);Architecture;Computer architecture;Mars;Pixel;Attention U-Net;convolutional block attention mechanism;knowledge distillation (KD);semantic segmentation},
   doi={10.1109/JIOT.2026.3726564}}
 ```
+2. If you use PBUnet, please cite this conference.
+```bibtex
+@INPROCEEDINGS{11742189,
+  author={Bhattacharya, Srijita and Das, Devapriya and Kandi, Kaustubh Anand and Joshi, Piyush and Adhikari, Mainak and Karidhal, Ritu},
+  booktitle={2026 IEEE Space, Aerospace and Defence Conference (SPACE)}, 
+  title={Partially Binarized UNet for Real-Time Mars Terrain Segmentation on Edge Space Platforms}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Modeling;Dies;Lead;Equations;Timing;Tagging;Mars;Printing;Modules (abstract algebra);Pixel;Binarized UNet;Mars Terrain Segmentation;Lightweight Attention;Edge Space Application},
+  doi={10.1109/SPACE70111.2026.11742189}}
+```
+ 
 
 - Paper: https://doi.org/10.1109/JIOT.2026.3726564
 - Dataset: https://huggingface.co/datasets/Anoushkaacc/MarTA-Net
