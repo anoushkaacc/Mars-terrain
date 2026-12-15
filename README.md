@@ -23,10 +23,10 @@ These methods are intended for research in planetary image analysis, geological 
 
 | Model / resource | Current status | Summary |
 |---|---|---|
-| **MarTA-Net** | **Published** | Terrain-aware U-Net enhanced with the Convolutional Block Attention Module (CBAM). The work studies channel and spatial attention for multi-class Martian surface segmentation and includes a lightweight quantized student-model direction. |
-| **Y-Net** | Experimental development | Encoder–decoder segmentation network using an EfficientNet-B0 encoder, Adaptive Gated Convolutional Blocks (AGCB), Channel-wise and Spatial Attention Integration Blocks (CSAIB), and Fusion Attention Refinement Blocks (FARB). It has a terrain-segmentation head and a separate boundary-prediction head. Its training pipeline includes rare-class-aware sampling and a composite loss. |
+| **MarTA-Net** | **Published** @ IEEE IOT Journal | Terrain-aware U-Net enhanced with the Convolutional Block Attention Module (CBAM). The work studies channel and spatial attention for multi-class Martian surface segmentation and includes a lightweight quantized student-model direction. |
+| **PBUNet** | **Presented** @ 2026 IEEE Space, Aerospace and Defence Conference (SPACE) | Selectively binarizes the deeper encoder blocks (Encoder-3 and Encoder-4) of the standard UNet to significantly reduce computational complexity while preserving low-level spatial features. |
 | **CCHNet** | Experimental development | A separate model track with model implementation and binarization/quantization experiments. The relevant scripts and notebook are grouped under `models/CCHNet/`. Architecture details and comparative results should be updated here as experiments are finalized. |
-| **MarTA-Net dataset** | Published | Curated Martian surface imagery and segmentation masks released on Hugging Face for research on multi-class terrain segmentation. |
+| **MarTA-Net dataset** | Available | Curated Martian surface imagery and segmentation masks released on Hugging Face for research on multi-class terrain segmentation. |
 
 Model status reflects the current repository roadmap; experimental implementations and results may change as evaluation continues.
 
@@ -39,13 +39,16 @@ Model status reflects the current repository roadmap; experimental implementatio
 - **IEEE Xplore:** [Read the publication](https://ieeexplore.ieee.org/abstract/document/11664087)
 - **DOI:** [10.1109/JIOT.2026.3726564](https://doi.org/10.1109/JIOT.2026.3726564)
 
-### Curated dataset
-
 The updated MarTA-Net dataset is hosted on Hugging Face:
 
 - **Dataset repository:** [Anoushkaacc/MarTA-Net](https://huggingface.co/datasets/Anoushkaacc/MarTA-Net)
 
 Refer to the dataset card for the current structure, label mapping, usage notes, and any updates to these counts.
+
+### PBUnet
+**S. Bhattacharya, D. Das, K. A. Kandi, P. Joshi, M. Adhikari and R. Karidhal**, "Partially Binarized UNet for Real-Time Mars Terrain Segmentation on Edge Space Platforms," 2026 IEEE Space, Aerospace and Defence Conference (SPACE), Bangalore, India, 2026, pp. 1-6, doi: 10.1109/SPACE70111.2026.11742189. keywords: {Modeling;Dies;Lead;Equations;Timing;Tagging;Mars;Printing;Modules (abstract algebra);Pixel;Binarized UNet;Mars Terrain Segmentation;Lightweight Attention;Edge Space Application},
+
+- **IEEE Xplore:** [Read the publication](https://ieeexplore.ieee.org/abstract/document/11742189)
 
 ## Repository structure
 
