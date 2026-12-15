@@ -95,7 +95,7 @@ Updates are recorded here to make the evolution of the project visible. Add date
 |---|---|---|
 | 2025 - 2026 | MarTA-Net paper published in the *IEEE Internet of Things Journal*. | Completed |
 | 2026 | Updated MarTA-Net dataset (12 class) released on Hugging Face. | Completed |
-| 2026 | Y-Net experimentation includes attention-enhanced encoder–decoder features, a boundary-prediction branch, and rare-class-aware training. | In progress |
+| 2026 | Partially Binarized Unet for Real-Time Mars Terrain Segmentation on Edge Space Platforms | Completed |
 | 2026 | CCHNet implementation and associated binarization and quantization scripts are present in the repository. | In progress |
 | Ongoing | Standardized evaluation, cross-model comparisons, and documentation of model efficiency and generalization. | Planned / ongoing |
 
